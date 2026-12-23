@@ -1,0 +1,6 @@
+{
+  "name": "โรงคั่วบ้านไม้ — Baan Mai Roastery",
+  "description": "ระบบสั่งซื้อกาแฟและเมล็ดกาแฟคั่วสด พร้อมรีวิวบรรยากาศร้าน ยืนยันตัวตนผ่าน Gmail ชำระเงินด้วย PromptPay QR Code แจ้งเตือนเสียงสด และประเมินความพึงพอใจ 0-10 เชื่อมต่อ Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
